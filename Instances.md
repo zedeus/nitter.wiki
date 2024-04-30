@@ -68,7 +68,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.tux.pizza](https://nitter.tux.pizza)                         | :x: | :x: | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tux.pizza)             |
 | [nitter.altgr.xyz](https://nitter.altgr.xyz)                         |         :x:        | :x: | :chile:       | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.altgr.xyz)             |
 | [nitter.io.lol](https://nitter.io.lol/)                              | :white_check_mark: |         :x:        | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.io.lol)                |
-| [nitter.no-logs.com](https://nitter.no-logs.com)                     | :white_check_mark: | :x: | :sweden:      | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.no-logs.com&latest)    |
+| [nitter.no-logs.com](https://nitter.no-logs.com)                     | :x: | :x: | :sweden:      | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.no-logs.com&latest)    |
 | [nitter.fediflix.org](https://nitter.fediflix.org)                   |         :x:        | :x: | :de:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.fediflix.org)          |
 | [nitter.nohost.network](https://nitter.nohost.network)               |         :x:        | :x: | :mexico:      | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.nohost.network)        |
 | [nitter.simpleprivacy.fr](https://nitter.simpleprivacy.fr)           |         :x:        | :x: | :fr:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.simpleprivacy.fr)      |
