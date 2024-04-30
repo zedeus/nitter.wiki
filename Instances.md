@@ -59,7 +59,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.d420.de](https://nitter.d420.de)                             |         :x:        | :x: | :de:          | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.d420.de)               |
 | [nitter.at](https://nitter.at)                                       | :white_check_mark: | :x: | :de:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.at)                    |
 | [bird.habedieeh.re](https://bird.habedieeh.re)                       | :white_check_mark: | :x: | :canada:      | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=bird.habedieeh.re)            |
-| [nitter.hostux.net](https://nitter.hostux.net)                       | :white_check_mark: | :x: | :fr:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.hostux.net)            |
+| [nitter.hostux.net](https://nitter.hostux.net)                       | :x: | :x: | :fr:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.hostux.net)            |
 | [nitter.adminforge.de](https://nitter.adminforge.de)                 | :x: | :x: | :de:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.adminforge.de)         |
 | [t.com.sb](https://t.com.sb/)                                        | :white_check_mark: | :x: | :estonia:     | [ZeroSSL](https://www.ssllabs.com/ssltest/analyze.html?d=t.com.sb)                     |
 | [nitter.kling.gg](https://nitter.kling.gg)                           |         :x:        | :x: | :netherlands: | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kling.gg)              |
@@ -80,7 +80,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.catsarch.com](https://nitter.catsarch.com)                   | :x: | :x: | :us:          | [ZeroSSL](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.catsarch.com)          |
 | [nitter.datura.network](https://nitter.datura.network)               | :x: | :x: | :de: | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.datura.network)        |
 | [n.populas.no](https://n.populas.no)                                 |         :x:        |         :x:        | :norway:      | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=n.populas.no)                 |
-| [nt.ggtyler.dev](https://nt.ggtyler.dev)                             | :white_check_mark: | :x: | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nt.ggtyler.dev)               |
+| [nt.ggtyler.dev](https://nt.ggtyler.dev)                             | :x: | :x: | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nt.ggtyler.dev)               |
 | [nitter.holo-mix.com](https://nitter.holo-mix.com/)                  | :white_check_mark: | :x: | :jp: | [Let's Encrypt + Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.holo-mix.com)          |
 | [n.opnxng.com](https://n.opnxng.com)                                 |        :x:      |        :x:            | :singapore: | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=n.opnxng.com)                 |
 | [nitter.tinfoil-hat.net](https://nitter.tinfoil-hat.net)             |         :x:        |         :x:        | :de: | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tinfoil-hat.net)       |
