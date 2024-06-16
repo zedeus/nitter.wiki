@@ -34,7 +34,6 @@ For a list of which instances are **working right now**, see the [nitter-status]
 
 | URL                                                                  | Online¹            | Working²           | Country       | Issuer & SSLLabs verification link                                                           |
 | :------------------------------------------------------------------- | :----------------- | :----------------- | :------------ | :------------------------------------------------------------------------------------------- |
-| [nitter.poast.org](https://nitter.poast.org/)                        | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)             |
 | [nitter.privacydev.net](https://nitter.privacydev.net)               | :white_check_mark: | ✅ | :fr:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacydev.net)        |
 | [xcancel.com](https://xcancel.com)                                   | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)        |
 | [nitter.kavin.rocks](https://nitter.kavin.rocks)                     | :white_check_mark: | :x: | :india:       | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kavin.rocks)           |
