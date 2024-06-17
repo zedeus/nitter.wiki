@@ -32,11 +32,13 @@ Note: Please add new instances to the bottom to preserve the order. In order to 
 
 For a list of which instances are **working right now**, see the [nitter-status](https://status.d420.de) project above. This table is the basis for instances listed on the status page.
 
+**Disclaimer: The nitter.poast.org instance may link to poast.org, which is potentially hosting illegal content. Use at your own risk.**
+
 | URL                                                                  | Online¹            | Working²           | Country       | Issuer & SSLLabs verification link                                                           |
 | :------------------------------------------------------------------- | :----------------- | :----------------- | :------------ | :------------------------------------------------------------------------------------------- |
-| [nitter.poast.org](https://nitter.poast.org/)                        | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)             |
 | [nitter.privacydev.net](https://nitter.privacydev.net)               | :white_check_mark: | ✅ | :fr:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacydev.net)        |
 | [xcancel.com](https://xcancel.com)                                   | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)        |
+| [nitter.poast.org](https://nitter.poast.org/)                        | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)             |
 | [nitter.kavin.rocks](https://nitter.kavin.rocks)                     | :white_check_mark: | :x: | :india:       | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kavin.rocks)           |
 | [nitter.moomoo.me](https://nitter.moomoo.me)                         | :white_check_mark: | :x: | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.moomoo.me)             |
 | [nitter.tiekoetter.com](https://nitter.tiekoetter.com)               | :white_check_mark: | :x: | :de:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)        |
