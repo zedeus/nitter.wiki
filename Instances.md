@@ -74,7 +74,6 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | <http://twitter.prnoid54e44a4bduq5due64jkk7wcnkxcp5kv3juncm7veptjcqudgyd.onion/> | :x:                | :x:                |
 | <http://nitter.micohauwkjbyw5meacrb4ipicwvwg4xtzl7y7viv53kig2mdcsvwkyyd.onion/>  | :x:                | :x:                |
 | <http://fbdi323aj3t6hdx4jtkuwxrnafzskquciowu2yu3jizfssaq35aow6ad.onion/>         | :white_check_mark: | :x:                |
-| <http://nitterqdyumlovt7tjqpdjrluitgmtpa53qq3idlpgoe4kxo7gs3xvad.onion/>         | :x:                | :x:                |
 | <http://nitter.privpw3tndpkw6pnp3g727zfgfdzbu3k6a7chv226s3xymv2p4eiuqyd.onion/>  | :x:                | :x:                |
 | <http://aaaaaxx74hbzeibageieowryhsqvimbdiitfkfe47tvgawkwkjh3coqd.onion/>         | :white_check_mark: | :x:                |
 | <http://wiio4sgs4247brk7hj6qck2jxnvldwfdbguigc5ivpxrsegnliyfvuqd.onion/>         | :x:                | :x:                |
