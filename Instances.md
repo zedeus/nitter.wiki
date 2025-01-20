@@ -36,7 +36,8 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | :------------------------------------------------------------------- | :----------------- | :----------------- | :------------ | :------------------------------------------------------------------------------------------- |
 | [xcancel.com](https://xcancel.com)                                   | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)        |
 | [nitter.privacydev.net](https://nitter.privacydev.net)               | :white_check_mark: | ✅ | :fr:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacydev.net)        |
-| [nitter.poast.org](https://nitter.poast.org/)                        | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)   
+| [nitter.poast.org](https://nitter.poast.org/)                        | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)
+| [lightbrd.com](https://lightbrd.com/)                        | :white_check_mark: | ✅ |  :tr:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)     
 | [nitter.lucabased.xyz](https://nitter.lucabased.xyz/)                | :white_check_mark: | :x: | :de:          | [Let's Encrypt + Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.lucabased.xyz)   
 | [nitter.kavin.rocks](https://nitter.kavin.rocks)                     | :white_check_mark: | :x: | :india:       | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kavin.rocks)           |
 | [nitter.tiekoetter.com](https://nitter.tiekoetter.com)               | :white_check_mark: | :x: | :de:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)        |
