@@ -28,22 +28,24 @@ Note: Please add new instances to the bottom to preserve the order. In order to 
 -->
 
 :x:¹ means the instance isn't online. \
-:x:² means the instance isn't working properly, mostly shows if an instance misses a vital change, e.g. timelines not loading.
+:x:² means the instance isn't working properly, mostly shows if an instance misses a vital change, e.g. timelines not loading. \
+³: Javascript files loaded in the pages for analytics purpose.
 
 For a list of which instances are **working right now**, see the [nitter-status](https://status.d420.de) project above. This table is the basis for instances listed on the status page.
 
-| URL                                                                  | Online¹            | Working²           | Country       | Issuer & SSLLabs verification link                                                           |
-| :------------------------------------------------------------------- | :----------------- | :----------------- | :------------ | :------------------------------------------------------------------------------------------- |
-| [xcancel.com](https://xcancel.com)                                   | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)        |
-| [nitter.privacydev.net](https://nitter.privacydev.net)               | :white_check_mark: | ✅ | :fr:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacydev.net)        |
-| [nitter.poast.org](https://nitter.poast.org/)                        | :white_check_mark: | ✅ | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)
-| [lightbrd.com](https://lightbrd.com/)                                | :white_check_mark: | ✅ |  :tr:          | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)     
-| [nitter.lucabased.xyz](https://nitter.lucabased.xyz/)                | :white_check_mark: | ✅ | :de:          | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.lucabased.xyz)   
-| [nitter.kavin.rocks](https://nitter.kavin.rocks)                     | :white_check_mark: | :x: | :india:       | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kavin.rocks)           |
-| [nitter.moomoo.me](https://nitter.moomoo.me)                         | :white_check_mark: | :x: | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.moomoo.me)             |
-| [nitter.holo-mix.com](https://nitter.holo-mix.com/)                  | :x: | :x: | :jp: | [Let's Encrypt + Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.holo-mix.com)          |            
-| [nitter.io.lol](https://nitter.io.lol/)                              | :x: |         :x:        | :us:          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.io.lol)                |
-| [nitter.rawbit.ninja](https://nitter.rawbit.ninja)                   | :x: | :x: | :us:          | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.rawbit.ninja)          |
+| URL                                                    | Online¹            | Working² | Country | Issuer & SSLLabs verification link                                                               | Analytics³ |
+| :----------------------------------------------------- | :----------------- | :------- | :------ | :----------------------------------------------------------------------------------------------- | :-------- |
+| [xcancel.com](https://xcancel.com)                     | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      | No      |
+| [nitter.privacydev.net](https://nitter.privacydev.net) | :white_check_mark: | ✅       | :fr:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacydev.net)            | No |
+| [nitter.poast.org](https://nitter.poast.org/)          | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)                 | No |
+| [lightbrd.com](https://lightbrd.com/)                  | :white_check_mark: | ✅       | :tr:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)                        | **Yes** |
+| [nitter.lucabased.xyz](https://nitter.lucabased.xyz/)  | :white_check_mark: | ✅       | :de:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.lucabased.xyz)                | **Yes** |
+| [nitter.kavin.rocks](https://nitter.kavin.rocks)       | :white_check_mark: | :x:      | :india: | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kavin.rocks)               |
+| [nitter.moomoo.me](https://nitter.moomoo.me)           | :white_check_mark: | :x:      | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.moomoo.me)                 |
+| [nitter.holo-mix.com](https://nitter.holo-mix.com/)    | :x:                | :x:      | :jp:    | [Let's Encrypt + Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.holo-mix.com) |
+| [nitter.io.lol](https://nitter.io.lol/)                | :x:                | :x:      | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.io.lol)                    |
+| [nitter.rawbit.ninja](https://nitter.rawbit.ninja)     | :x:                | :x:      | :us:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.rawbit.ninja)                 |
+
 
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
