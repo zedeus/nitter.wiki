@@ -32,7 +32,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [xcancel.com](https://xcancel.com)                     | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      | No      |
 | [nitter.privacydev.net](https://nitter.privacydev.net) | :white_check_mark: | ✅       | :fr:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacydev.net)            | No |
 | [nitter.poast.org](https://nitter.poast.org/)          | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)                 | No |
-| [lightbrd.com](https://lightbrd.com/)                  | :white_check_mark: | ✅       | :tr:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)                        | **Yes** |
+| [lightbrd.com](https://lightbrd.com/)                  | :white_check_mark: | ✅       | :tr:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)                        | No |
 | [nitter.lucabased.xyz](https://nitter.lucabased.xyz/)  | :white_check_mark: | ✅       | :de:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.lucabased.xyz)                | **Yes** |
 | [nitter.lunar.icu](https://nitter.lunar.icu)           | :white_check_mark: | :x:      | :de: | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.lunar.icu) |
 | [nitter.kavin.rocks](https://nitter.kavin.rocks)       | :white_check_mark: | :x:      | :india: | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kavin.rocks)               |
