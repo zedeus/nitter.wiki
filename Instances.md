@@ -44,8 +44,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.lunar.icu](https://nitter.lunar.icu)           | :white_check_mark: | :x:      | :de: | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.lunar.icu) |
 | [nitter.kavin.rocks](https://nitter.kavin.rocks)       | :white_check_mark: | :x:      | :india: | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kavin.rocks)               |
 | [nitter.moomoo.me](https://nitter.moomoo.me)           | :white_check_mark: | :x:      | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.moomoo.me)                 |
-| [nitter.holo-mix.com](https://nitter.holo-mix.com/)    | :x:                | :x:      | :jp:    | [Let's Encrypt + Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.holo-mix.com) |
-| [nitter.rawbit.ninja](https://nitter.rawbit.ninja)     | :x:                | :x:      | :us:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.rawbit.ninja)                 |
+
 
 
 ### Tor
