@@ -1,5 +1,5 @@
 > [!WARNING]
-> Running a large public instance is difficult, and is not feasible with a small amount accounts.
+> Running a large public instance is difficult, and is not feasible with a small amount of accounts.
 > If you'd like to run one, consider reaching out to `@zedeus:nolog.chat` (Matrix) or zedeus@pm.me (email) for assistance with getting started.
 
 Nitter requires real accounts to authenticate API requests. The sessions are loaded from `sessions.jsonl` in the directory where the `nitter` binary is. You can overwrite this by setting the environment variable `NITTER_SESSIONS_FILE`.
