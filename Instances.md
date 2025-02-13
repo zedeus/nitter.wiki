@@ -37,7 +37,6 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.lucabased.xyz](https://nitter.lucabased.xyz/)  | :white_check_mark: | ✅       | :de:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.lucabased.xyz)                | Analytics³ |
 | [nitter.space](https://nitter.space/)                  | :white_check_mark: | ✅       | :us:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.space)                        | Ads        |
 | [nitter.lunar.icu](https://nitter.lunar.icu)           | :white_check_mark: | :x:      | :de:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.lunar.icu)                    |            |
-| [nitter.kavin.rocks](https://nitter.kavin.rocks)       | :white_check_mark: | :x:      | :india: | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kavin.rocks)               |            |
 | [nitter.moomoo.me](https://nitter.moomoo.me)           | :white_check_mark: | :x:      | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.moomoo.me)                 |            |
 
 
