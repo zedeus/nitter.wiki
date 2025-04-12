@@ -35,7 +35,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.poast.org](https://nitter.poast.org/)          | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)                 |            |
 | [lightbrd.com](https://lightbrd.com/)                  | :white_check_mark: | ✅       | :tr:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)                        |            |           |            |
 | [nitter.space](https://nitter.space/)                  | :white_check_mark: | ✅       | :us:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.space)                        |     Ads       |
-| [nitter.privacyredirect.com](https://nitter.privacyredirect.com/)                  | :white_check_mark: | :x:       | 🇫🇮     | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com)                        |            |
+                |            |
 
 
 
