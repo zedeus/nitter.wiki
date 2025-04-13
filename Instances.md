@@ -30,11 +30,11 @@ For a list of which instances are **working right now**, see the [nitter-status]
 
 | URL                                                    | Online¹            | Working² | Country | Issuer & SSLLabs verification link                                                               | Notes      |
 | :----------------------------------------------------- | :----------------- | :------- | :------ | :----------------------------------------------------------------------------------------------- | :--------- |
-| [xcancel.com](https://xcancel.com)                     | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      |            |
-| [nitter.privacydev.net](https://nitter.privacydev.net) | :white_check_mark: | ✅       | :fr:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacydev.net)            |            |
+| [xcancel.com](https://xcancel.com)                     | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      |            |          |            |
 | [nitter.poast.org](https://nitter.poast.org/)          | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)                 |            |
+| [nitter.privacyredirect.com](https://nitter.privacyredirect.com/) | :white_check_mark: | ✅ | 🇫🇮 | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com) | | 
 | [lightbrd.com](https://lightbrd.com/)                  | :white_check_mark: | ✅       | :tr:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)                        |            |           |            |
-| [nitter.privacyredirect.com](https://nitter.privacyredirect.com/) | :white_check_mark: | ✅ | 🇫🇮 | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com) | |               
+| [nitter.space](https://nitter.space/) | :white_check_mark: | ✅ |:us: | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.space) | Ads |                
 
 
 ### Tor
