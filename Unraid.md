@@ -49,7 +49,7 @@ With that in mind, the installation of Nitter is rather simple once you have the
 - Enter terminal from the webGUI of Unraid and navigate over to /mnt/user/appdata/nitter
 - Use your terminal text editor of choice (vi or nano)
   _For example – nano nitter.conf_
-- Paste in the contents of the nitter.conf directly from https://github.com/zedeus/nitter/blob/master/nitter.conf
+- Paste in the contents of the nitter.conf directly from https://github.com/zedeus/nitter/blob/master/nitter.example.conf
 - Update your nitter.conf to your desired settings, including redis details.
 
 19. Start your Nitter docker container
