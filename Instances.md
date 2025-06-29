@@ -30,7 +30,6 @@ For a list of which instances are **working right now**, see the [nitter-status]
 
 | URL                                                    | Online¹            | Working² | Country | Issuer & SSLLabs verification link                                                               | Notes      |
 | :----------------------------------------------------- | :----------------- | :------- | :------ | :----------------------------------------------------------------------------------------------- | :--------- |
-| [nittertwitter.com](https://nittertwitter.com/)                  | :white_check_mark: | ✅       | :chile:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nittertwitter.com)                        |            |           |            |
 | [xcancel.com](https://xcancel.com)                     | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      |            |          |            |
 | [nitter.poast.org](https://nitter.poast.org/)          | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)                 |            |
 | [nitter.privacyredirect.com](https://nitter.privacyredirect.com/) | :white_check_mark: | ✅ | 🇫🇮 | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com) | | 
@@ -39,6 +38,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.tiekoetter.com](https://nitter.tiekoetter.com/)                  | :white_check_mark: | ✅       | :de:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)                        |            |           |            |
 | [nitter.kareem.one](https://nitter.kareem.one/)                  | :white_check_mark: | ✅       | :indonesia:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kareem.one)                        |            |           |            |
 | [nuku.trabun.org](https://nuku.trabun.org/)                  | :white_check_mark: | ✅       | :chile:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)                        |            |           |            |
+| [nittertwitter.com](https://nittertwitter.com/)                  | :white_check_mark: | ✅       | :chile:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nittertwitter.com)                        |            |           |            |
 
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
