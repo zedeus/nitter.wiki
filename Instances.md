@@ -38,8 +38,10 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.tiekoetter.com](https://nitter.tiekoetter.com/)                  | :white_check_mark: | ✅       | :de:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)                        |            |           |            |
 | [nitter.kareem.one](https://nitter.kareem.one/)                  | :white_check_mark: | ✅       | :indonesia:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kareem.one)                        |            |           |            |
 | [nuku.trabun.org](https://nuku.trabun.org/)                  | :white_check_mark: | ✅       | :chile:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)                        |            |           |            |
+| [nitter.kuuro.net/](https://nitter.kuuro.net/)                  | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kuuro.net) | | | |
 
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
 | :------------------------------------------------------------------------------- | :----------------- | :----------------- |
 | <http://nitter.coffee2m3bjsrrqqycx6ghkxrnejl2q6nl7pjw2j4clchjj6uk5zozad.onion/>  | :white_check_mark: | :x:                |
+| <http://nitter.kuuro5abqix6tfku77wj32srkicgqh3f7ro77ctpda7ub7a7mlv4jsid.onion/>  | :white_check_mark: | :white_check_mark: |
