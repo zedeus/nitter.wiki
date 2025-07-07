@@ -28,19 +28,18 @@ Note: Please add new instances to the bottom to preserve the order. In order to 
 
 For a list of which instances are **working right now**, see the [nitter-status](https://status.d420.de) project above. This table is the basis for instances listed on the status page.
 
-| URL                                                    | Online¹            | Working² | Country | Issuer & SSLLabs verification link                                                               | Notes      |
-| :----------------------------------------------------- | :----------------- | :------- | :------ | :----------------------------------------------------------------------------------------------- | :--------- |
-| [xcancel.com](https://xcancel.com)                     | :white_check_mark: | ✅       | :us:    | [Buypass](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      |            |          |            |
-| [nitter.poast.org](https://nitter.poast.org/)          | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)                 |            |
-| [nitter.privacyredirect.com](https://nitter.privacyredirect.com/) | :white_check_mark: | ✅ | 🇫🇮 | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com) | | 
-| [lightbrd.com](https://lightbrd.com/)                  | :white_check_mark: | ✅       | :tr:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)                        |            |           |            |
-| [nitter.space](https://nitter.space/) | :white_check_mark: | ✅ |:us: | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.space) | Ads |  
-| [nitter.tiekoetter.com](https://nitter.tiekoetter.com/)                  | :white_check_mark: | ✅       | :de:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)                        |            |           |            |
-| [nitter.kareem.one](https://nitter.kareem.one/)                  | :white_check_mark: | ✅       | :indonesia:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kareem.one)                        |            |           |            |
-| [nuku.trabun.org](https://nuku.trabun.org/)                  | :white_check_mark: | ✅       | :chile:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)                        |            |           |            |
-| [nitter.kuuro.net/](https://nitter.kuuro.net/)                  | :white_check_mark: | ✅       | :us:    | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kuuro.net) | | |  |
-| [nittertwitter.com](https://nittertwitter.com)                     | :white_check_mark: | ❌       | :us:    | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nittertwitter.com)                      |            |          |            |
-
+| URL                                                               | Online¹            | Working² | Country     | Issuer & SSLLabs verification link                                                         | Notes |
+| :---------------------------------------------------------------- | :----------------- | :------- | :---------- | :----------------------------------------------------------------------------------------- | :---- |
+| [xcancel.com](https://xcancel.com)                                | :white_check_mark: | ✅       | :us:        | [Buypass](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      |       |
+| [nitter.poast.org](https://nitter.poast.org/)                     | :white_check_mark: | ✅       | :us:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)           |       |
+| [nitter.privacyredirect.com](https://nitter.privacyredirect.com/) | :white_check_mark: | ✅       | 🇫🇮          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com) |       |
+| [lightbrd.com](https://lightbrd.com/)                             | :white_check_mark: | ✅       | :tr:        | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=lightbrd.com)                  |       |
+| [nitter.space](https://nitter.space/)                             | :white_check_mark: | ✅       | :us:        | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.space)                  | Ads   |
+| [nitter.tiekoetter.com](https://nitter.tiekoetter.com/)           | :white_check_mark: | ✅       | :de:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)      |       |
+| [nitter.kareem.one](https://nitter.kareem.one/)                   | :white_check_mark: | ✅       | :indonesia: | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kareem.one)             |       |
+| [nuku.trabun.org](https://nuku.trabun.org/)                       | :white_check_mark: | ✅       | :chile:     | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)               |       |
+| [nitter.kuuro.net/](https://nitter.kuuro.net/)                    | :white_check_mark: | ✅       | :us:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kuuro.net)           |       |
+| [nittertwitter.com](https://nittertwitter.com)                    | :white_check_mark: | ❌       | :us:        | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nittertwitter.com)             |       |
 
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
