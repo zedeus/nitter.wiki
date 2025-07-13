@@ -30,6 +30,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 
 | URL                                                               | Online¹            | Working² | Country     | Issuer & SSLLabs verification link                                                         | Notes |
 | :---------------------------------------------------------------- | :----------------- | :------- | :---------- | :----------------------------------------------------------------------------------------- | :---- |
+| [twitterviewer.io](https://www.twitterviewer.io/)                                | :white_check_mark: | ✅       | :us:        | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=twitterviewer.io)                      |       |
 | [xcancel.com](https://xcancel.com)                                | :white_check_mark: | ✅       | :us:        | [Buypass](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      |       |
 | [nitter.poast.org](https://nitter.poast.org/)                     | :white_check_mark: | ✅       | :us:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)           |       |
 | [nitter.privacyredirect.com](https://nitter.privacyredirect.com/) | :white_check_mark: | ✅       | 🇫🇮          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com) |       |
