@@ -1,1 +1,23 @@
-_nitter_
+stop using nitter thanks
+
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
+# GO AWAY
