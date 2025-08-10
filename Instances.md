@@ -37,7 +37,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.space](https://nitter.space/)                             | :white_check_mark: | ✅       | :us:        | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.space)                  | Ads   |
 | [nitter.tiekoetter.com](https://nitter.tiekoetter.com/)           | :white_check_mark: | ✅       | :de:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)      |       |
 | [nuku.trabun.org](https://nuku.trabun.org/)                       | :white_check_mark: | ✅       | :chile:     | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)               |       |
-| [nitter.kuuro.net](https://nitter.kuuro.net/)                       | :white_check_mark: | ✅       | :us:     | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kuuro.net)               |       |
+| [nitter.kuuro.net](https://nitter.kuuro.net/)                       | :white_check_mark: | ✅       | :us:     | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kuuro.net)               | NSFW Enabled |
 | [worldcorrespondents.com](https://worldcorrespondents.com/)                       | :white_check_mark: | ✅       | :us:     | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=worldcorrespondents.com)               | No Javascript anti-scraper test server, NSFW      |
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
