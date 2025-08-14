@@ -42,5 +42,3 @@ For a list of which instances are **working right now**, see the [nitter-status]
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
 | :------------------------------------------------------------------------------- | :----------------- | :----------------- |
-| <http://nitter.coffee2m3bjsrrqqycx6ghkxrnejl2q6nl7pjw2j4clchjj6uk5zozad.onion/>  | :white_check_mark: | :x:                |
-| <http://nitter.kuuro5abqix6tfku77wj32srkicgqh3f7ro77ctpda7ub7a7mlv4jsid.onion/>  | :white_check_mark: | :white_check_mark: |
