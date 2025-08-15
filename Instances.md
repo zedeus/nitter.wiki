@@ -38,7 +38,15 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.tiekoetter.com](https://nitter.tiekoetter.com/)           | :white_check_mark: | ✅       | :de:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)      |       |
 | [nuku.trabun.org](https://nuku.trabun.org/)                       | :white_check_mark: | ✅       | :chile:     | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)               |       |
 | [nitter.kuuro.net](https://nitter.kuuro.net/)                       | :white_check_mark: | ✅       | :us:     | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kuuro.net)               | NSFW Enabled |
+
+### Semi-private
+
+Instances requiring some sort of login. Filtering from public ones in order to not appear on the public list (status.d420.de).
+
+| URL                                                               | Online¹            | Working² | Country     | Issuer & SSLLabs verification link                                                         | Notes |
+| :---------------------------------------------------------------- | :----------------- | :------- | :---------- | :----------------------------------------------------------------------------------------- | :---- |
 | [worldcorrespondents.com](https://worldcorrespondents.com/)                       | :white_check_mark: | ✅       | :us:     | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=worldcorrespondents.com)               | No Javascript anti-scraper test server, NSFW, use login nitter/nitter     |
+
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
 | :------------------------------------------------------------------------------- | :----------------- | :----------------- |
