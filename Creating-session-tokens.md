@@ -16,7 +16,7 @@ To create a session, you can use the `get_session.py` script in this repo. Note 
 # assuming you're in the root nitter folder
 cd tools
 python3 -m venv venv && source venv/bin/activate # optional
-pip install pyotp requests
+pip install pyotp requests cloudscraper
 python get_session.py <username> <password> <2fa secret> ../sessions.jsonl
 ```
 
