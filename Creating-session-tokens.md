@@ -20,6 +20,8 @@ pip install pyotp requests cloudscraper
 python get_session.py <username> <password> <2fa secret> ../sessions.jsonl
 ```
 
+`cloudscraper` is used to bypass the Cloudflare's 403 error when making requests to X.com.
+
 `2fa secret` refers to the secret used to generate OTP tokens. This is provided by Twitter during the 2FA setup, where you can copy it by clicking "can't scan" on the QR code page. If you already have 2FA setup, you can either grab the secret from your OTP app/extension/etc, or you can disable 2FA and set it up again.
 
 You can now run Nitter, and you should see the following:
