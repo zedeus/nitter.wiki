@@ -5,29 +5,30 @@
 Nitter requires real accounts to authenticate API requests. The sessions are loaded from `sessions.jsonl` in the directory where the `nitter` binary is. You can overwrite this by setting the environment variable `NITTER_SESSIONS_FILE`.
 
 JSONL, aka NDJSON, is the only supported format. The filename must end in `.jsonl`. The file should look like this:
+
 ```json
-{"oauth_token": "...", "oauth_token_secret": "..."}
-{"oauth_token": "...", "oauth_token_secret": "..."}
-{"oauth_token": "...", "oauth_token_secret": "..."}
+{"kind": "cookie", "auth_token": "...", "ct0": "...", "username": "...", "id": "..."}
+{"kind": "cookie", "auth_token": "...", "ct0": "...", "username": "...", "id": "..."}
 ```
 
-To create a session, you can use the `get_session.py` script in this repo. Note that this script assumes the account has 2FA enabled, which is strongly recommended. 
+Note that username and id are optional, but they make it easier to troubleshoot and monitor your sessions.
+
+## Using get_web_session.py
+
+To create a session, use the `get_web_session.py` script in the `tools/` directory:
+
 ```sh
-# assuming you're in the root nitter folder
-cd tools
-python3 -m venv venv && source venv/bin/activate # optional
-pip install pyotp requests cloudscraper
-python get_session.py <username> <password> <2fa secret> ../sessions.jsonl
+pip install -r requirements.txt
+python3 get_web_session.py <username> <password> [totp_secret] --append ../sessions.jsonl
 ```
 
-`cloudscraper` is used to bypass the Cloudflare's 403 error when making requests to X.com.
+The script handles 2FA automatically if a TOTP secret is provided. The secret is the base32 string provided by x.com during 2FA setup, accessible by clicking "can't scan" on the QR code page. If you already have 2FA setup, copy the secret from your authenticator app, or disable 2FA and set it up again.
 
-`2fa secret` refers to the secret used to generate OTP tokens. This is provided by Twitter during the 2FA setup, where you can copy it by clicking "can't scan" on the QR code page. If you already have 2FA setup, you can either grab the secret from your OTP app/extension/etc, or you can disable 2FA and set it up again.
+You can now run Nitter and should see:
 
-You can now run Nitter, and you should see the following:
 ```
 [sessions] Parsing JSONL account sessions file: ./sessions.jsonl
 [sessions] Successfully added 1 valid account sessions.
 ```
 
-If you have more than one account, you can run the script again, though it's recommended to run this through a proxy/VPN if you're planning to create many sessions.
+For multiple accounts, simply run the script again. It's a good idea to use proxies/VPNs if creating many sessions, but it's unknown how much this affects your risk of getting banned.
