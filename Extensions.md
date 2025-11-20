@@ -33,7 +33,7 @@
 [Firefox](https://addons.mozilla.org/en-US/firefox/addon/redirector/) — [Chromium-based](https://chrome.google.com/webstore/detail/redirector/ocgpenflpmgnfapjedencafcfakcekcd) — [GitHub](https://github.com/einaregilsson/Redirector)
 
 ##### Twitter
-- Example URL: `https://twitter.com/`
+- Example URL: `https://x.com/`
 - Include pattern: `^(?:https?://)(?:www\.|mobile\.|)twitter\.com/(.*)`
 - Redirect to: `https://nitter.net/$1`
 - Pattern type: `Regular Expression`
@@ -52,14 +52,14 @@
 
 #### [Request Control (Chrome)](https://chrome.google.com/webstore/detail/request-control/gkadogdmakibilhnklflcgaennojgipd)
 ```
-REDIRECT ^https://twitter.com TO https://nitter.net
+REDIRECT ^https://x.com TO https://nitter.net
 ```
 
 ### Bookmarklet by @Mennaruuk
 
 Add a new bookmark with this snippet as the "Location" field:
 ```js
-javascript:window.location.assign(window.location.href.replace(/(mobile.)?twitter.com/,'nitter.net'))
+javascript:window.location.assign(window.location.href.replace(/(mobile.)?x.com/,'nitter.net'))
 ```
 When you click a twitter link, you can now click this bookmark and it will take you to the nitter.net equivalent.
 
