@@ -34,7 +34,7 @@
 
 ##### Twitter
 - Example URL: `https://x.com/`
-- Include pattern: `^(?:https?://)(?:www\.|mobile\.|)twitter\.com/(.*)`
+- Include pattern: `^(?:https?://)(?:www\.|mobile\.|)x\.com/(.*)`
 - Redirect to: `https://nitter.net/$1`
 - Pattern type: `Regular Expression`
 
