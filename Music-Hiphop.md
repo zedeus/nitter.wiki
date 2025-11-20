@@ -1,0 +1,1 @@
+I love playing games [text](url)
