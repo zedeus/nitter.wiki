@@ -37,7 +37,14 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nitter.space](https://nitter.space/)                             | :white_check_mark: | ✅       | :us:        | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.space)                  | Ads,NSFW Enabled   |
 | [nitter.tiekoetter.com](https://nitter.tiekoetter.com/)           | :white_check_mark: | ✅       | :de:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)      |       |
 | [nuku.trabun.org](https://nuku.trabun.org/)                       | :white_check_mark: | ✅       | :chile:     | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)               |       |
+| [nitter.catsarch.com](https://nitter.catsarch.com/)                       | :white_check_mark: | ✅       | :us:     | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.catsarch.com)               |       |
 
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
 | :------------------------------------------------------------------------------- | :----------------- | :----------------- |
+| [nitter.catsarchywsyuss6jdxlypsw5dc7owd5u5tr6bujxb7o6xw2hipqehyd.onion](http://nitter.catsarchywsyuss6jdxlypsw5dc7owd5u5tr6bujxb7o6xw2hipqehyd.onion/)                       | :white_check_mark: | ✅       |
+
+### I2P
+| URL                                                                              | Online¹            | Working²           |
+| :------------------------------------------------------------------------------- | :----------------- | :----------------- |
+| [va7j3ssqh7e26twc2sflrwjrn7uxryuenatcmfp7njnr5hmvtuiq.b32.i2p](http://va7j3ssqh7e26twc2sflrwjrn7uxryuenatcmfp7njnr5hmvtuiq.b32.i2p/)                       | :white_check_mark: | ✅       |
