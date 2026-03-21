@@ -48,3 +48,7 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | URL                                                                              | Online¹            | Working²           |
 | :------------------------------------------------------------------------------- | :----------------- | :----------------- |
 | [va7j3ssqh7e26twc2sflrwjrn7uxryuenatcmfp7njnr5hmvtuiq.b32.i2p](http://va7j3ssqh7e26twc2sflrwjrn7uxryuenatcmfp7njnr5hmvtuiq.b32.i2p/)                       | :white_check_mark: | ✅       |
+
+### Public instances performance community recommendations
+
+@unixfox created a GitHub repository where you can pick configurations into your public instance for improving its performance: https://github.com/unixfox/nitter-public-instances-customizations
