@@ -19,7 +19,8 @@
 ### Mobile
 | Name                                                                                             | Sites                                    | Comment                                                       |
 | :----------------------------------------------------------------------------------------------- | :--------------------------------------- | :------------------------------------------------------------ |
-| iPhone: [Redirector Shortcut](https://www.icloud.com/shortcuts/3e90ac68c77b45eb82cb18dab519ff76) | Twitter                                  | iPhone shortcut                                               |
+| iPhone: [Redirector Shortcut](https://www.icloud.com/shortcuts/878542123e894a6da82f3d33292cc9c0) | Twitter (x.com)                                  | iPhone shortcut for any browser                                              |
+| iPhone: [Redirector Shortcut (Firefox)](https://www.icloud.com/shortcuts/3e90ac68c77b45eb82cb18dab519ff76) | Twitter                                  | iPhone shortcut for Firefox                                              |
 | iPhone: [Privacy Redirect](https://apps.apple.com/app/privacy-redirect/id1578144015)             | Twitter, Reddit, YouTube, Instagram, Google Translate/Maps/Search, Medium | iPhone Safari Extension (iOS 15+) |
 | Android: [UntrackMe](https://f-droid.org/packages/app.fedilab.nitterizeme/)                      | Google Maps, Instagram, Twitter, YouTube | Android app. You can control which redirections and instances |
 | Android: [twitter2nitter](https://f-droid.org/uk/packages/eu.auct.twitter2nitter/)               | Twitter                                  | Android app. You can change Nitter instance                   |
