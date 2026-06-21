@@ -30,6 +30,9 @@ For a list of which instances are **working right now**, see the [nitter-status]
 
 | URL                                                               | Online¹            | Working² | Country     | Issuer & SSLLabs verification link                                                         | Notes |
 | :---------------------------------------------------------------- | :----------------- | :------- | :---------- | :----------------------------------------------------------------------------------------- | :---- |
+| [nitt.tr](https://nitt.tr/)                       | :white_check_mark: | ✅       | (unknown)  | (unknown)               | Check this [comment](https://github.com/zedeus/nitter/issues/1280#issuecomment-4524057968)      |
+| [nitter.miningtcup.me](https://nitter.miningtcup.me/)                       | :white_check_mark: | ✅       | (unknown)  | (unknown)               |       |
+| [nt.vern.cc](https://nt.vern.cc/)                       | :white_check_mark: | ✅       | (unknown)  | (unknown)               |       |
 | [xcancel.com](https://xcancel.com)                                | :white_check_mark: | ✅       | :us:        | [Buypass](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      |       |
 | [nitter.poast.org](https://nitter.poast.org/)                     | :white_check_mark: | ✅       | :us:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)           |       |
 | [nitter.privacyredirect.com](https://nitter.privacyredirect.com/) | :white_check_mark: | ✅       | 🇫🇮          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com) |       |
