@@ -39,7 +39,6 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [nuku.trabun.org](https://nuku.trabun.org/)                       | :white_check_mark: | ✅       | :chile:     | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)               |       |
 | [nitter.catsarch.com](https://nitter.catsarch.com/)                       | :white_check_mark: | ✅       | :us:/:de:  | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.catsarch.com)               | [nitter.us.catsarch.com](https://nitter.us.catsarch.com) for NSFW |
 | [nitter.kareem.one](https://nitter.kareem.one/)                       | :white_check_mark: | ✅       | 🇸🇬  | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.kareem.one)               |       |
-| [nt.vern.cc](https://nt.vern.cc/)                       | :white_check_mark: | ✅       | (unknown)  | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nt.vern.cc)  |       |
 
 ### Tor
 | URL                                                                              | Online¹            | Working²           |
