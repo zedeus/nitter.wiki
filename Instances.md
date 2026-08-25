@@ -33,7 +33,6 @@ For a list of which instances are **working right now**, see the [nitter-status]
 | [xcancel.com](https://xcancel.com)                                | :white_check_mark: | ✅       | :us:        | [Buypass](https://www.ssllabs.com/ssltest/analyze.html?d=xcancel.com)                      |       |
 | [nitter.poast.org](https://nitter.poast.org/)                     | :white_check_mark: | ✅       | :us:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.poast.org)           |       |
 | [nitter.privacyredirect.com](https://nitter.privacyredirect.com/) | :white_check_mark: | ✅       | 🇫🇮          | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.privacyredirect.com) |       |
-
 | [nitter.tiekoetter.com](https://nitter.tiekoetter.com/)           | :white_check_mark: | ✅       | :de:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.tiekoetter.com)      |       |
 | [nuku.trabun.org](https://nuku.trabun.org/)                       | :white_check_mark: | ✅       | :chile:     | [Cloudflare](https://www.ssllabs.com/ssltest/analyze.html?d=nuku.trabun.org)               |       |
 | [nitter.catsarch.com](https://nitter.catsarch.com/)               | :white_check_mark: | ✅       | :us:        | [Let's Encrypt](https://www.ssllabs.com/ssltest/analyze.html?d=nitter.catsarch.com)               | NSFW supported |
