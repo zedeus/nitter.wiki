@@ -7,14 +7,12 @@
 ## Third-party Nitter services
 | Name                                                          | Description                                                      |
 | :------------------------------------------------------------ | :--------------------------------------------------------------- |
-| [Twiiit](https://twiiit.com)                                  | Randomly picks a server from this wiki*                          |
+| [Twiiit](https://twiiit.com)                                  | Randomly picks a server from this wiki *                         |
 | [nitter-status](https://status.d420.de)                       | Instance uptime & health checks                                  |
 <!--
 Only picks from nitter.net, and the rate limited instance nitter.privacydev.com.
 | [Farside](https://farside.link)                               | Randomly picks a working instance for various frontends          |
 -->
-
-* If you want your instance to show up on twiiit.com then whitelist `/jack` from the in Cloudflare or other DoS protection. Twiiit uses that account to test responsiveness.
 
 ## Public
 
@@ -52,4 +50,5 @@ For a list of which instances are **working right now**, see the [nitter-status]
 
 ### Public instances performance community recommendations
 
-@unixfox created a GitHub repository where you can pick configurations into your public instance for improving its performance: https://github.com/unixfox/nitter-public-instances-customizations
+* @unixfox created a GitHub repository where you can pick configurations into your public instance for improving its performance: https://github.com/unixfox/nitter-public-instances-customizations
+* If you want your instance to show up on twiiit.com then whitelist `/jack` from the in Cloudflare or other DoS protection. Twiiit uses that account to test responsiveness.
